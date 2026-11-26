@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+# internal lab records: kept in this private history, left out of public exports (git archive)
+docs/OPTL_Workflow_Standing_Rules.md export-ignore
+OPTL_Mine_and_Bake_v0.6.html export-ignore

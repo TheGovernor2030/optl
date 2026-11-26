@@ -1,0 +1,10 @@
+{
+  "name": "fs.write",
+  "version": "0.2.0",
+  "description": "Write a UTF-8 file inside the workspace, with dry-run preview and plan-based commit.",
+  "side_effects": "write",
+  "permissions": {"filesystem": {"read": ["/workspace/**"], "write": ["/workspace/**"]}, "network": "none", "subprocess": false, "env": []},
+  "input_schema": {"type": "object", "required": ["path", "content"], "properties": {"path": {"type": "string"}, "content": {"type": "string"}, "mode": {"type": "string", "enum": ["create", "overwrite", "create_or_overwrite"], "default": "create_or_overwrite"}, "max_bytes": {"type": "integer", "default": 200000, "minimum": 1}, "dry_run": {"type": "boolean", "default": true}, "commit": {"type": "boolean", "default": false}, "plan_id": {"type": "string"}}, "additionalProperties": false},
+  "output_schema": {"type": "object", "required": ["target", "action"], "properties": {"plan_id": {"type": ["string", "null"]}, "target": {"type": "string"}, "action": {"type": "string", "enum": ["create", "overwrite", "noop"]}, "bytes": {"type": "integer"}, "sha256": {"type": "string"}, "diff": {"type": "string"}, "existing_sha256": {"type": ["string", "null"]}, "existing_bytes": {"type": ["integer", "null"]}, "expires_ts": {"type": ["string", "null"]}, "committed": {"type": "boolean"}, "backup": {"type": ["string", "null"]}}},
+  "limits": {"timeout_ms": 5000, "max_output_bytes": 200000}, "idempotent": false, "dry_run": true
+}

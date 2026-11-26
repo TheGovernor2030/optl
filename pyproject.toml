@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optl"
+version = "0.7.1"
+description = "Offline Tool Layer: safe local tools for AI agents (read, search, approved writes, sandboxed Python, SQLite, HTTP mocks). Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+keywords = ["ai-agents", "llm", "tools", "sandbox", "agent-tools", "offline", "mcp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+optl = "optl.__main__:main"
+
+[tool.setuptools]
+packages = ["optl", "optl.tools"]

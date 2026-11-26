@@ -1,0 +1,10 @@
+{
+  "name": "local.search",
+  "version": "0.1.0",
+  "description": "Literal text search over local files (no network, no external binaries).",
+  "side_effects": "read",
+  "permissions": {"filesystem": {"read": ["/workspace/**"], "write": []}, "network": "none", "subprocess": false, "env": []},
+  "input_schema": {"type": "object", "required": ["query"], "properties": {"query": {"type": "string", "minLength": 1}, "root": {"type": "string", "default": "."}, "max_results": {"type": "integer", "default": 50, "minimum": 1, "maximum": 500}, "max_file_bytes": {"type": "integer", "default": 1048576}, "case_sensitive": {"type": "boolean", "default": false}}, "additionalProperties": false},
+  "output_schema": {"type": "object", "required": ["results", "files_scanned", "truncated"], "properties": {"results": {"type": "array", "items": {"type": "object", "required": ["path", "line_no", "line"], "properties": {"path": {"type": "string"}, "line_no": {"type": "integer"}, "line": {"type": "string"}}}}, "files_scanned": {"type": "integer"}, "truncated": {"type": "boolean"}}},
+  "limits": {"timeout_ms": 5000, "max_output_bytes": 200000}, "idempotent": true, "dry_run": false
+}

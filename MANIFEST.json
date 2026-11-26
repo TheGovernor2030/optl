@@ -1,0 +1,418 @@
+{
+  "schemaVersion": "2.0.0",
+  "package": "OPTL_Offline_Tool_Layer",
+  "packageVersion": "0.7.1",
+  "baseVersion": "0.7.0",
+  "status": "adversarially-reviewed-and-hardened",
+  "createdAtLocal": "2026-10-20",
+  "timezone": "America/New_York",
+  "verificationSummary": {
+    "tests": "122 passed + 1 skipped (pytest), full suite OK (stdlib runner), on Windows 11 / Python 3.14 and Linux / Python 3.12",
+    "windows_sandbox": "Job Object limits (memory, CPU time, one process) verified against raw CreateProcess, endless loop, 600 MB allocation, network egress",
+    "findings_remediated": 10
+  },
+  "inventory": "SHA256SUMS",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sizeBytes": 221,
+      "sha256": "bc911416b7a67e4b316b4cdb0754ea81e6a598629f41e1c9bfacedbb2a419644"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "sizeBytes": 1153,
+      "sha256": "e04a7b72b280546e9a4b8227a68f86fd52b985dac5e3a456a18ecd48d4ead9ac"
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "sizeBytes": 869,
+      "sha256": "81fec17d56f9db5c161369ac0cff93a039b2bb980c53ebbe15794bad88e465d4"
+    },
+    {
+      "path": ".gitignore",
+      "sizeBytes": 53,
+      "sha256": "46f637e8eddb1c3a47838a6d53a99bbeec68fcb8278a5554301d850f914567be"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sizeBytes": 1314,
+      "sha256": "4c9fa9f3c86a6f8389de89e6492c981bdc2661f9bb005c53366ef54b89f98123"
+    },
+    {
+      "path": "LICENSE",
+      "sizeBytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "NOTICE",
+      "sizeBytes": 275,
+      "sha256": "b78c876f8c6f24d02b795f673e387aa414efc4f1f83fc57a1fbb96088a430ecc"
+    },
+    {
+      "path": "README.md",
+      "sizeBytes": 4318,
+      "sha256": "e8cace51bc1f3c1c68d6f51c6918367d11c48568f991176d258903aca329bb68"
+    },
+    {
+      "path": "docs/ADVERSARIAL_REVIEW.md",
+      "sizeBytes": 8445,
+      "sha256": "e681a5bd79b9f6af50ec9a1122a45622f288570dadb0b49cb91ee361d0b45efa"
+    },
+    {
+      "path": "docs/TEST_EVIDENCE.md",
+      "sizeBytes": 3344,
+      "sha256": "18ed1083f3f7903facf151293c204e6cb60a4af4f01bff68d7a4eeb48e206c5e"
+    },
+    {
+      "path": "manifests/exec.python.json",
+      "sizeBytes": 1786,
+      "sha256": "7952523b0832618a018574a84b7ec277998f6a84dcbcc2af4ca435e9a3b32b7c"
+    },
+    {
+      "path": "manifests/fs.patch.json",
+      "sizeBytes": 1600,
+      "sha256": "8cf241fbd35db1f50ea1ae2b9793927d74b38340041b34ed878194654cef58ec"
+    },
+    {
+      "path": "manifests/fs.read.json",
+      "sizeBytes": 848,
+      "sha256": "266d5ca23bd473c8e57114531ea3925f8c3d655bc01a724d81d01729f2435f60"
+    },
+    {
+      "path": "manifests/fs.write.json",
+      "sizeBytes": 1446,
+      "sha256": "07ebd13127309d112c55329cab235c37b18af0bc783b0e2f2aecc1f45a185139"
+    },
+    {
+      "path": "manifests/local.search.json",
+      "sizeBytes": 1176,
+      "sha256": "e29bd1c0c9609b970af0cc2252406a04252a3d24b52e81ac9d6741dc213708a2"
+    },
+    {
+      "path": "manifests/sqlite.query.json",
+      "sizeBytes": 962,
+      "sha256": "dff6cb42b3ab4d64bf6f48483d71c46977cd3bcff8f8b27a04a2eb00b26e697c"
+    },
+    {
+      "path": "manifests/tap.capture_list.json",
+      "sizeBytes": 538,
+      "sha256": "3242bb5f4f2f529c148ccb94e70056f9161f21940f90f78a6a1d8b946b85af19"
+    },
+    {
+      "path": "manifests/tap.mock_clear.json",
+      "sizeBytes": 476,
+      "sha256": "23724610c5841b7a55a07e12f74324b47a2d9c8d634f1d0fd468b720c1b14124"
+    },
+    {
+      "path": "manifests/tap.mock_get.json",
+      "sizeBytes": 490,
+      "sha256": "47a27c4c0ec055d53753abbb04b2932cabda57665d6eb58b463a8eb9f4a0645a"
+    },
+    {
+      "path": "manifests/tap.mock_set.json",
+      "sizeBytes": 631,
+      "sha256": "33611bac17caf6d06166d92660a0682b0b5a5cce9bb860bd96ee09941b1f84de"
+    },
+    {
+      "path": "manifests/tap.scan.json",
+      "sizeBytes": 585,
+      "sha256": "35247a08c0c407429b1d0321d44c69662dec65e9d81f38407e8eb6074d1f6912"
+    },
+    {
+      "path": "manifests/tap.wait.json",
+      "sizeBytes": 627,
+      "sha256": "a2bdbe908b93225d3530be64403d131cc55c98515ecf1ef54cfafdfb34b94b8b"
+    },
+    {
+      "path": "manifests/tether.pack.json",
+      "sizeBytes": 658,
+      "sha256": "bae653be361b9e647435672415ef11a72398ce0e8793e2e1e5f974a600b6aaa4"
+    },
+    {
+      "path": "manifests/tether.slice.json",
+      "sizeBytes": 641,
+      "sha256": "aeef712a63b3ef00afc4e1c634a75ea6130772e89276a0e4982c389bc86e873c"
+    },
+    {
+      "path": "manifests/tether.spill.json",
+      "sizeBytes": 695,
+      "sha256": "05140cf7ff0c1e52f646bd3cebf3c680a37f150d0d8b34430f415aef914cc1ec"
+    },
+    {
+      "path": "manifests/tether.unpack.json",
+      "sizeBytes": 594,
+      "sha256": "614c2310f1449cf6b6b3388fe6dd0ceb52960c8ce464ae792dea0349141ddc64"
+    },
+    {
+      "path": "manifests/tether.vitals.json",
+      "sizeBytes": 426,
+      "sha256": "b05fe0da105079ef936dd3025fce9bd8dffb01833a36c6c43d1adb72325b0a70"
+    },
+    {
+      "path": "optl/__init__.py",
+      "sizeBytes": 147,
+      "sha256": "424692d75fb33e6028a6b6b41f672218c97545cd26cb63f903ae7f09e2552e20"
+    },
+    {
+      "path": "optl/__main__.py",
+      "sizeBytes": 7073,
+      "sha256": "e1ba39fb7334c52ce4e91111a17e06da6c81cca25af0a901532c61829bb19773"
+    },
+    {
+      "path": "optl/_winjob.py",
+      "sizeBytes": 4529,
+      "sha256": "4577b6d014e477707e423c3f44128c08b647f0a0447508307b9b7a22e7a1e0da"
+    },
+    {
+      "path": "optl/approvals.py",
+      "sizeBytes": 1494,
+      "sha256": "0b72a8de50405c12141af39f38d27604e03ea627e0a170d639c4c331f86a8f09"
+    },
+    {
+      "path": "optl/audit.py",
+      "sizeBytes": 1171,
+      "sha256": "1462e58e29e6c60cae3b4f4ea0de0a42740d4da11abb7285bb54bf636e6a58c6"
+    },
+    {
+      "path": "optl/backups.py",
+      "sizeBytes": 1515,
+      "sha256": "c0cec99eb09e89c481a6554093bef1913818deabe8ee3ab60134a0547c0fe3a7"
+    },
+    {
+      "path": "optl/contract.py",
+      "sizeBytes": 4191,
+      "sha256": "86de7f41d639e2194d53b46e2f7c3d0a4fc4ff1b55e2f95eb149148eb0554022"
+    },
+    {
+      "path": "optl/diffutil.py",
+      "sizeBytes": 565,
+      "sha256": "4d73979da3661734d809ebd20da873f73a4feedd66bf204de2c4d73d3249ff06"
+    },
+    {
+      "path": "optl/paths.py",
+      "sizeBytes": 2259,
+      "sha256": "900eeffeed67156cdf2a5e41772d8996f4e5a0c5ca966bc4c705341dd9d22e3d"
+    },
+    {
+      "path": "optl/tap.py",
+      "sizeBytes": 7191,
+      "sha256": "4a874cec3cc96875473a1e57152411d4f9ac1af7e61a39b8cfa97c04035f91cf"
+    },
+    {
+      "path": "optl/tap_server.py",
+      "sizeBytes": 3195,
+      "sha256": "02bb45c27aacf074b82ad6c8ba2c9ddb568769c8d27fcf9d4e2133c3d4683922"
+    },
+    {
+      "path": "optl/tether.py",
+      "sizeBytes": 11897,
+      "sha256": "23e6951f603487b40438a3845a5bb2d4cd58da3014a5dd1d8e5d17a7af6c2d7d"
+    },
+    {
+      "path": "optl/tools/__init__.py",
+      "sizeBytes": 585,
+      "sha256": "6a0ede3e7adbc9f5e35cb38805536b1fc4c4bbe8f0b48fdf33d4ac98d5899beb"
+    },
+    {
+      "path": "optl/tools/exec_python.py",
+      "sizeBytes": 13574,
+      "sha256": "4eefa6e0b8071ae3569761c7fb3e4f06e65e2985b21a41e5c19363c15d9574b9"
+    },
+    {
+      "path": "optl/tools/fs_patch.py",
+      "sizeBytes": 7166,
+      "sha256": "8e4a1befcd93121cf18a63be3d1245b23a949eea2ff166049ae872a3eb44b495"
+    },
+    {
+      "path": "optl/tools/fs_read.py",
+      "sizeBytes": 2834,
+      "sha256": "55cba8dc6a2d5c87cdd7bceba26227282fd0812245181fa68a5dc225613ef53f"
+    },
+    {
+      "path": "optl/tools/fs_write.py",
+      "sizeBytes": 6874,
+      "sha256": "ba32c972ac35dc1f763eceb03dfbf39d5135e9611205f271cdaeac7524342cfb"
+    },
+    {
+      "path": "optl/tools/local_search.py",
+      "sizeBytes": 4417,
+      "sha256": "13cd7d0be0bc5e9dd7ad806305d988552c7433fe9324ccf6aa5b92540db87273"
+    },
+    {
+      "path": "optl/tools/sqlite_query.py",
+      "sizeBytes": 4707,
+      "sha256": "f1005f9727977daeebb8c118f6963848805cac073f56ea8950337fe34afd5fe1"
+    },
+    {
+      "path": "optl/tools/tap_capture_list.py",
+      "sizeBytes": 115,
+      "sha256": "b8da771a72f933e4d1e4f81778fc5514b652653f735da44de03b63eb6c60ab6f"
+    },
+    {
+      "path": "optl/tools/tap_mock_clear.py",
+      "sizeBytes": 109,
+      "sha256": "7ea5eb173e6aa586c950a995b30e09b55a2dc15b6ed7ac242a0966a7201bbfe2"
+    },
+    {
+      "path": "optl/tools/tap_mock_get.py",
+      "sizeBytes": 103,
+      "sha256": "3d9441fd7a49b27b92cf43c27d1c5342c53053258d2e0412defb2b3f3ef1f794"
+    },
+    {
+      "path": "optl/tools/tap_mock_set.py",
+      "sizeBytes": 103,
+      "sha256": "48eee482d1b447e2282babcff6448b08083334e4b6ec83ca7cff6c3a58e6f17f"
+    },
+    {
+      "path": "optl/tools/tap_scan.py",
+      "sizeBytes": 91,
+      "sha256": "60a416cf57fb44a655377ada6dbde2e6d42b8af62c32752482412d9c175aeb47"
+    },
+    {
+      "path": "optl/tools/tap_wait.py",
+      "sizeBytes": 91,
+      "sha256": "5f10b800607b9feaf217cfdf9f888c8c69cf896cf34c4e6c3065b848fefaac51"
+    },
+    {
+      "path": "optl/tools/tether_pack.py",
+      "sizeBytes": 97,
+      "sha256": "fc193cca273512eaed4fcba72c3f261d0f28cb8514b42c67b56274e01c79a121"
+    },
+    {
+      "path": "optl/tools/tether_slice.py",
+      "sizeBytes": 102,
+      "sha256": "bad70f245c5f3020b3e51c1d7ff6a7a2edddb510794b71b4c43e790ebb438895"
+    },
+    {
+      "path": "optl/tools/tether_spill.py",
+      "sizeBytes": 100,
+      "sha256": "ee110015c8db5acdf14cf5c1192ec36ea8f92faecddbc662c5337a414145baa5"
+    },
+    {
+      "path": "optl/tools/tether_unpack.py",
+      "sizeBytes": 103,
+      "sha256": "6de4fa72f705709c0226d2365518ade1af87d54b07cf9c4a61dc24f95571d10c"
+    },
+    {
+      "path": "optl/tools/tether_vitals.py",
+      "sizeBytes": 103,
+      "sha256": "b18f9239c633afe9e7b7d5c4204cc19c72bad0fc30baac3de0e05b32212863a6"
+    },
+    {
+      "path": "pyproject.toml",
+      "sizeBytes": 781,
+      "sha256": "e19cd3ed7495e7403de2694efc7a0115b39c3996ecd693dd8718d45866064172"
+    },
+    {
+      "path": "pytest.ini",
+      "sizeBytes": 40,
+      "sha256": "efcce6f55356a0fdaf6f9631b9d9a9a92fd1caba8ddce5809b8a77bb998cc3ba"
+    },
+    {
+      "path": "registry.json",
+      "sizeBytes": 1269,
+      "sha256": "7197bb2c7adb58f61507eb1485536780ff5ef77add95430006c598c87734beb2"
+    },
+    {
+      "path": "skills/SKILL_CATALOG.md",
+      "sizeBytes": 979,
+      "sha256": "69fadc3383426f517d32c585006401a3782f525dd859221f8f5750fb440f32b6"
+    },
+    {
+      "path": "skills/exec-python-best-effort/SKILL.md",
+      "sizeBytes": 528,
+      "sha256": "f9933133db1ec4bd48426316fc622a8c73d97c5a829e4b6f97e294777a0f6b9e"
+    },
+    {
+      "path": "skills/optl-adversarial-hardening/SKILL.md",
+      "sizeBytes": 1511,
+      "sha256": "d34ce39d18d50da56e9b71f6075088382237957555c7853cb25956ebe6548dc1"
+    },
+    {
+      "path": "skills/tap-loopback-mock/SKILL.md",
+      "sizeBytes": 553,
+      "sha256": "698da92971df6720301f7fe2f75f0d544444705c5f5fe423b0e2a2b85dfdffd7"
+    },
+    {
+      "path": "skills/tether-context-control/SKILL.md",
+      "sizeBytes": 630,
+      "sha256": "2f58bc7ccbd2fb3f7a51c704c7ca278cf35a36dff6fb81d71b606186bad11f74"
+    },
+    {
+      "path": "tests/conftest.py",
+      "sizeBytes": 237,
+      "sha256": "7610eafb81af8ca702ea5e9e4684fb7b986203f497f90c074d91483a6b9819eb"
+    },
+    {
+      "path": "tests/test_approvals.py",
+      "sizeBytes": 1024,
+      "sha256": "6f9447ee80cecb08ca3dac72932975f978fd31203fc6f9260604c0c07a5b3fad"
+    },
+    {
+      "path": "tests/test_backups.py",
+      "sizeBytes": 615,
+      "sha256": "849f247013f5c127cc9a888d5a68af622c454aedd4e3adeeccdec7e7a70b9f74"
+    },
+    {
+      "path": "tests/test_contract.py",
+      "sizeBytes": 1938,
+      "sha256": "7dd67b93dce5bf7d7916242e914130168be7303499fcc9b016a2217a9c2aeebf"
+    },
+    {
+      "path": "tests/test_exec_python.py",
+      "sizeBytes": 5004,
+      "sha256": "9bbb80dc012ae2de9566af137689071b8d3d85c2d129974e10003c4966c1180d"
+    },
+    {
+      "path": "tests/test_fs_patch.py",
+      "sizeBytes": 1902,
+      "sha256": "41c21c49632f25a3b42206811a34b501582ec3c8e9bf6d66038d479a59c7afa7"
+    },
+    {
+      "path": "tests/test_fs_read.py",
+      "sizeBytes": 1980,
+      "sha256": "32136b168c2100f9d89866c084baf4c05363fb0f796b3162b326543c2ec82b54"
+    },
+    {
+      "path": "tests/test_fs_write.py",
+      "sizeBytes": 3796,
+      "sha256": "89cbb8fb969e842a7fd59987e2278f476fff2522cb129bb27280e7084b6eb091"
+    },
+    {
+      "path": "tests/test_local_search.py",
+      "sizeBytes": 2040,
+      "sha256": "23690c8a8d428711ba178b646492b25db9cb0dcf5c5890ecdc6d4f3f145bd148"
+    },
+    {
+      "path": "tests/test_offline.py",
+      "sizeBytes": 2656,
+      "sha256": "6158cc65bf9b405df4057f4c458152a97bfd537e8d83d9a0a951e3c6a2422385"
+    },
+    {
+      "path": "tests/test_optl_adversarial.py",
+      "sizeBytes": 13342,
+      "sha256": "a59205a088ece4992b91d536e2774c3fa348c9d64e9e5bee2b3aaf7350a9b995"
+    },
+    {
+      "path": "tests/test_sqlite_query.py",
+      "sizeBytes": 2241,
+      "sha256": "6f22f07bbc205ecfbc7aad0b224ebc36ee8cfa1daab8a293aba121cdea33459f"
+    },
+    {
+      "path": "tests/test_tap.py",
+      "sizeBytes": 2086,
+      "sha256": "7a3b14c9f04ceb0b3c4a3d06eb3c6556e3e5539c1e55d6f4b50884bbb51dc731"
+    },
+    {
+      "path": "tests/test_tether.py",
+      "sizeBytes": 2550,
+      "sha256": "be2a041c31f71446071d82e8582cb14fbe1030dabe61c0a4aee689496d283b9a"
+    },
+    {
+      "path": "tools/make_manifest.py",
+      "sizeBytes": 2452,
+      "sha256": "c9b8e48692c3430963d6481c044265825d490732c599f2c31f23de820a3f0864"
+    }
+  ],
+  "auditedBy": "Gemini (AI model, adversarial review)"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "fs.read",
+  "version": "0.1.0",
+  "description": "Read a UTF-8 text file inside the workspace.",
+  "side_effects": "read",
+  "permissions": {"filesystem": {"read": ["/workspace/**"], "write": []}, "network": "none", "subprocess": false, "env": []},
+  "input_schema": {"type": "object", "required": ["path"], "properties": {"path": {"type": "string"}, "max_bytes": {"type": "integer", "default": 200000, "minimum": 1}}, "additionalProperties": false},
+  "output_schema": {"type": "object", "required": ["path", "content", "bytes_read", "sha256", "truncated"], "properties": {"path": {"type": "string"}, "content": {"type": "string"}, "bytes_read": {"type": "integer"}, "sha256": {"type": "string"}, "truncated": {"type": "boolean"}}},
+  "limits": {"timeout_ms": 5000, "max_output_bytes": 200000}, "idempotent": true, "dry_run": false
+}

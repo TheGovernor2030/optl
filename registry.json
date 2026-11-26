@@ -1,0 +1,48 @@
+{
+  "registry_version": "0.7.1",
+  "runtime": {
+    "language": "python",
+    "version": ">=3.10",
+    "network": "loopback-scoped",
+    "stdlib_only": true,
+    "workspace_root": "/workspace"
+  },
+  "tools": [
+    "manifests/fs.read.json",
+    "manifests/local.search.json",
+    "manifests/sqlite.query.json",
+    "manifests/fs.write.json",
+    "manifests/fs.patch.json",
+    "manifests/exec.python.json",
+    "manifests/tether.spill.json",
+    "manifests/tether.slice.json",
+    "manifests/tether.pack.json",
+    "manifests/tether.unpack.json",
+    "manifests/tether.vitals.json",
+    "manifests/tap.scan.json",
+    "manifests/tap.wait.json",
+    "manifests/tap.mock_set.json",
+    "manifests/tap.mock_get.json",
+    "manifests/tap.mock_clear.json",
+    "manifests/tap.capture_list.json"
+  ],
+  "harness": {
+    "version": "0.4.0",
+    "task_dir": "tasks/",
+    "trace_format_version": 1
+  },
+  "tether": {
+    "version": "0.6.0",
+    "streams_dir": ".audit/tether/streams",
+    "bundles_dir": ".audit/tether/bundles",
+    "inline_bundle_cap_bytes": 65536
+  },
+  "tap": {
+    "version": "0.6.0",
+    "config_dir": ".audit/tap",
+    "server_module": "optl.tap_server",
+    "default_server_port": 8999,
+    "max_scan_ports": 200
+  },
+  "base_registry_version": "0.6"
+}
