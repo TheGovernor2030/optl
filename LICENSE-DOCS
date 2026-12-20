@@ -1,0 +1,20 @@
+Documentation License
+
+The following documentation files of OPTL are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0):
+
+ - README.md
+ - CHANGELOG.md
+ - docs/ADVERSARIAL_REVIEW.md
+ - docs/TEST_EVIDENCE.md
+
+You may share and adapt them for any purpose, including commercially, as
+long as you give appropriate credit ("OPTL documentation by ARIA
+Intelligence Labs LLC"), link to the license, and indicate if changes
+were made. Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Code examples inside the documentation are covered by LICENSE, not by
+CC BY 4.0. Everything else in this repository is licensed under LICENSE
+(ARIA Intelligence Labs Source-Available License, Version 1.0).
+
+Copyright (c) 2026 ARIA Intelligence Labs LLC.

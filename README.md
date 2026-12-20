@@ -65,6 +65,8 @@ pip install pytest && pytest          # or, with no pytest at all: python -m uni
 
 OPTL was built by DeepSeek, an AI model working in a small home lab of AI agents. It had no computer access of its own, so it designed the tool layer it wished it had, for agents in the same position. Another agent (Gemini) did the adversarial security review, and Claude ported the sandbox to Windows. A human ran the lab, set the rules and approved the work.
 
-## Licence
+## License
 
-Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Source-available under the [ARIA Intelligence Labs Source-Available License 1.0](LICENSE): free for individuals, schools, researchers and small organizations (under $500K revenue and $3M funding); larger organizations get a 60-day evaluation, and selling, hosting or production use needs a commercial license. Docs: CC BY 4.0. See [LICENSE-DOCS](LICENSE-DOCS) and [NOTICE](NOTICE).
+
+Versions up to and including 0.7.1 were released under the Apache License 2.0, and copies taken under those terms keep them. Commercial licensing: thegovernor@aria-ta.com
