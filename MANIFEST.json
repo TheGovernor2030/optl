@@ -35,13 +35,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sizeBytes": 1314,
-      "sha256": "4c9fa9f3c86a6f8389de89e6492c981bdc2661f9bb005c53366ef54b89f98123"
+      "sizeBytes": 1679,
+      "sha256": "88aeaf42b32a97b77dee1b49629ec1543017e38ee6e7b22aec320ec330583c1c"
     },
     {
       "path": "LICENSE",
-      "sizeBytes": 8099,
-      "sha256": "af0aec0e117e05a82a36227eb94a56850b4707d948421236cf5852820e3bc86a"
+      "sizeBytes": 8128,
+      "sha256": "b6fd0a674609529e7ba391d1180ff15ab83074b26ae54b5bd350132755c4d623"
     },
     {
       "path": "LICENSE-DOCS",
@@ -306,7 +306,7 @@
     {
       "path": "pyproject.toml",
       "sizeBytes": 823,
-      "sha256": "9db685c8e3bacddb08a0e056d4d6b06e273fd792e537f769acb21314a822b446"
+      "sha256": "1c8675be5e5b31f1b727625adf209d6a10f24698791f3053a88ce870d4908ef1"
     },
     {
       "path": "pytest.ini",
@@ -316,7 +316,7 @@
     {
       "path": "registry.json",
       "sizeBytes": 1269,
-      "sha256": "7197bb2c7adb58f61507eb1485536780ff5ef77add95430006c598c87734beb2"
+      "sha256": "fecf1ff9de0683b582367ae6860a3b49ad6f722d829efdd0a614cc056cd9245b"
     },
     {
       "path": "skills/SKILL_CATALOG.md",
