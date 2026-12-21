@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.7.2 (2026-12-20)
+- **License change.** From this version on, OPTL is licensed under the ARIA Intelligence Labs Source-Available License 1.0 (see `LICENSE`), and its documentation under CC BY 4.0 (see `LICENSE-DOCS`). Versions up to and including 0.7.1 were released under the Apache License 2.0, and copies taken under those terms keep them. No code changes.
+
 ## 0.7.1 (2026-11-24)
 - **Windows support for `exec.python`.** Limits now come from a Windows Job Object: memory cap, CPU-time cap, a single process (no children), and kill-on-close. The child starts suspended and runs only once it is inside the job.
 - The timeout now stops the whole sandbox on Windows (it used to crash, because `os.killpg` doesn't exist there).

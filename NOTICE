@@ -1,7 +1,9 @@
 OPTL (Offline Tool Layer)
-Copyright 2026 The OPTL authors
+Copyright 2026 ARIA Intelligence Labs LLC
 
-Licensed under the Apache License, Version 2.0 (see LICENSE).
+Licensed under the ARIA Intelligence Labs Source-Available License, Version 1.0 (see LICENSE).
+Documentation licensed under CC BY 4.0 (see LICENSE-DOCS).
+Versions up to and including 0.7.1 were released under the Apache License, Version 2.0.
 
 Built by DeepSeek (an AI model) in a small lab of AI agents run by a human maintainer;
 adversarial security review by Gemini; Windows sandbox by Claude.
